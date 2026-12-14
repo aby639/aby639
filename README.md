@@ -3,7 +3,7 @@
     <source media="(prefers-reduced-motion: reduce) and (max-width: 640px)" srcset="./assets/cinema/hero-mobile-still.png" />
     <source media="(prefers-reduced-motion: reduce)" srcset="./assets/cinema/hero-still.png" />
     <source media="(max-width: 640px)" srcset="./assets/cinema/hero-mobile.gif" />
-    <img src="./assets/cinema/hero.gif" width="100%" alt="Aby. Full-stack developer in Scotland. Demon Slayer plays alongside the introduction. Visit my portfolio." />
+    <img src="./assets/cinema/hero.gif" width="100%" alt="Aby Daniel Varghese, full-stack developer in Scotland. Open my portfolio." />
   </picture>
 </a>
 
@@ -14,11 +14,21 @@
   <a href="mailto:sunnyvarghese25007@gmail.com"><strong>EMAIL ↗</strong></a>
 </p>
 
-I'm **Aby Daniel Varghese**. I build mobile apps, websites and APIs. I'm based in Scotland and studying for an MSc in Information Technology with Web Development at **UWS**.
+I’m **Aby Daniel Varghese**, a full-stack developer based in Hamilton, Scotland. I’m finishing an MSc in Information Technology with Web Development at the University of the West of Scotland and looking for a graduate developer role in 2027.
 
-Right now, I'm working on **MemoLens**. I'm also an anime fan.
+## [DineThread](https://aby-portfolio-gules.vercel.app/work/dinethread)
 
-<br />
+**Restaurant ordering and live tracking** · MSc dissertation · Team of five
+
+What happens if the kitchen gets your order but your phone never gets the receipt? I built the checkout recovery flow so a retry returns the original order, while a second helping gets a new order number.
+
+In a local test, I sent five simultaneous requests for each of 400 purchases. The original checkout created 2,000 orders. With a purchase ID and a unique index in MongoDB, it created exactly 400.
+
+<sub>Next.js · React · JavaScript · MongoDB · Mongoose · Jest</sub>
+
+[Live site](https://dinethread-group7.vercel.app/) &nbsp; / &nbsp; [My case study](https://aby-portfolio-gules.vercel.app/work/dinethread) &nbsp; / &nbsp; [Test results](https://github.com/aby639/DineThread-Group-07/blob/main/research-records/order-recovery/RESULTS.md) &nbsp; / &nbsp; [Team repository](https://github.com/aby639/DineThread-Group-07)
+
+## [MemoLens](https://aby-portfolio-gules.vercel.app/work/memolens)
 
 <a href="https://www.youtube.com/watch?v=bV9s-qFNM9c">
   <picture>
@@ -29,15 +39,15 @@ Right now, I'm working on **MemoLens**. I'm also an anime fan.
   </picture>
 </a>
 
-Save photos with captions, moods, tags and optional voice notes. Entries stay on your device, with favourites and search.
+I built MemoLens to keep the story behind a photo. Add a mood, a caption or a voice note, then search your memories by tag. Entries stay on your device.
 
-**React Native · Expo · TypeScript · AsyncStorage**
+<sub>React Native · Expo · TypeScript · AsyncStorage</sub>
 
 [Watch the demo](https://www.youtube.com/watch?v=bV9s-qFNM9c) &nbsp; / &nbsp; [Code](https://github.com/aby639/my-gallery) &nbsp; / &nbsp; [Project details](https://aby-portfolio-gules.vercel.app/work/memolens)
 
-<sub>Personal project in testing. Voice recording runs on Android and iOS; the demo uses the web version with sample entries.</sub>
+<sub>The walkthrough uses sample entries in the web version. Recording a voice note requires the mobile app.</sub>
 
-<br /><br />
+<br />
 
 <picture>
   <source media="(max-width: 640px)" srcset="./assets/cinema/projects-mobile.svg" />
@@ -45,11 +55,11 @@ Save photos with captions, moods, tags and optional voice notes. Entries stay on
 </picture>
 
 ### [RAG News Chatbot ↗](https://github.com/aby639/RAG-Powered-Chatbot-for-News-Websites)
-Questions about news articles, answered with source links and session history.<br />
+Ask a question about the news and follow the answer back to the articles it draws on.<br />
 <sub>React · Express · Qdrant · Gemini · Redis</sub>
 
 ### [Product Data Explorer ↗](https://github.com/aby639/product-explorer)
-Browse books from World of Books and refresh their saved details.<br />
+Browse a book catalogue that keeps the last saved price and availability if a refresh fails.<br />
 <sub>Next.js · NestJS · TypeScript · PostgreSQL</sub>
 
 ### [ScentMatch AI ↗](https://github.com/aby639/ScentMatch-AI-)
@@ -59,23 +69,25 @@ A fragrance assistant that matches requests against a perfume catalogue.<br />
 <br />
 
 <details>
-<summary><strong>Website projects ↗</strong></summary>
+<summary><strong>Website concepts and live demos</strong></summary>
 
 <br />
 
-Four website concepts for fictional businesses.
+Five independent website concepts for fictional businesses. [Browse all five](https://aby-portfolio-gules.vercel.app/work?filter=product).
 
-<a href="https://aby-portfolio-gules.vercel.app/work/clydecraft"><img src="./assets/clydecraft-2026.png" width="100%" alt="ClydeCraft trades website concept: forest-green design, project photography and a material selector." /></a>
+**[Still & Story](https://still-story-studio-demo.netlify.app/)** — a photography portfolio with a wedding album you can turn through as you scroll.
 
-**[ClydeCraft](https://aby-portfolio-gules.vercel.app/work/clydecraft)** — a trades website concept with a material selector and sample quote form.
+<a href="https://aby-portfolio-gules.vercel.app/work/clydecraft"><img src="./assets/clydecraft-2026.png" width="100%" alt="ClydeCraft trades website with a material selector." /></a>
+
+**[ClydeCraft](https://aby-portfolio-gules.vercel.app/work/clydecraft)** — a trades website concept with a material selector and sample quote form. [Open demo](https://clydecraft-trades-demo.vercel.app/)
 
 <a href="https://aby-portfolio-gules.vercel.app/work/cairn-house"><img src="./assets/cairn-2026.jpg" width="100%" alt="Cairn House website concept for a Highland retreat." /></a>
 
-**[Cairn House](https://aby-portfolio-gules.vercel.app/work/cairn-house)** — a website concept for a Highland retreat.
+**[Cairn House](https://aby-portfolio-gules.vercel.app/work/cairn-house)** — a Highland retreat website. [Open demo](https://cairn-house-retreat-demo.vercel.app/)
 
 <a href="https://aby-portfolio-gules.vercel.app/work/alderwick-house"><img src="./assets/alderwick-2026.png" width="100%" alt="Alderwick House care-home website concept, with warm photography and clear visiting information." /></a>
 
-**[Alderwick House](https://aby-portfolio-gules.vercel.app/work/alderwick-house)** — a care-home website concept with visiting information.
+**[Alderwick House](https://aby-portfolio-gules.vercel.app/work/alderwick-house)** — a care-home website concept with visiting information. [Open demo](https://care-home-template.vercel.app/)
 
 <a href="https://aby-portfolio-gules.vercel.app/work/morrow-studio"><img src="./assets/morrow-2026.png" width="100%" alt="Morrow Studio salon website concept with a style selector." /></a>
 
@@ -86,10 +98,10 @@ Four website concepts for fictional businesses.
 <br />
 
 **Tools I use**<br />
-React · React Native · Next.js · TypeScript · Python · Django · FastAPI · NestJS · PostgreSQL · Redis<br />
+React · React Native · Next.js · TypeScript · Python · Django · FastAPI · NestJS · MongoDB · PostgreSQL · Redis<br />
 Git · Docker · Postman · Motion · GSAP · Playwright · Jest · Vitest
 
-<br /><br />
+<br />
 
 <picture>
   <source media="(max-width: 640px)" srcset="./assets/cinema/naruto-title-mobile.svg" />
@@ -100,8 +112,6 @@ Git · Docker · Postman · Motion · GSAP · Playwright · Jest · Vitest
   <img src="./assets/after-hours/naruto-sasuke-supplied.gif" width="100%" alt="Naruto and Sasuke fighting over turquoise water." />
 </picture>
 
-<sub>Naruto here. Demon Slayer up top.</sub>
-
 <details>
 <summary>Clip credits</summary>
 
@@ -111,7 +121,7 @@ The Demon Slayer opening uses [this clip shared on Tenor](https://tenor.com/view
 
 <br />
 
-### My contribution snake
+### GitHub activity
 
 <picture>
   <source media="(prefers-reduced-motion: reduce)" srcset="./assets/after-hours/contributions-still.png" />
@@ -119,7 +129,7 @@ The Demon Slayer opening uses [this clip shared on Tenor](https://tenor.com/view
   <img src="https://raw.githubusercontent.com/aby639/aby639/output/github-contribution-grid-snake.svg" width="100%" alt="A snake moving through my GitHub contribution grid." />
 </picture>
 
-<br /><br />
+<br />
 
 <a href="mailto:sunnyvarghese25007@gmail.com">
   <picture>
@@ -128,4 +138,4 @@ The Demon Slayer opening uses [this clip shared on Tenor](https://tenor.com/view
   </picture>
 </a>
 
-[Email](mailto:sunnyvarghese25007@gmail.com) &nbsp; / &nbsp; [LinkedIn](https://www.linkedin.com/in/aby639) &nbsp; / &nbsp; [Portfolio](https://aby-portfolio-gules.vercel.app)
+<p align="center"><a href="mailto:sunnyvarghese25007@gmail.com">Email me</a> &nbsp; / &nbsp; <a href="https://www.linkedin.com/in/aby639">LinkedIn</a> &nbsp; / &nbsp; <a href="https://aby-portfolio-gules.vercel.app/work">Browse my work</a></p>
